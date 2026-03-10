@@ -39,10 +39,36 @@ th {
 }
 
 .contenedor-busqueda {
-  margin: 20px; 
+  justify-content: space-between;
+  margin-right: 60%;
+  margin-bottom: 20px;
   padding: 15px; 
   border: 1px solid #ddd; 
   border-radius: 5px;
+}
 
+.input {
+  width: 100%; 
+  padding: 8px; 
+  margin-top: 5px; 
+  margin-bottom: 15px; 
+  border: 1px solid #ccc; 
+  border-radius: 4px;
+}
+
+.titulo {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.contenedor-botones {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.nuevo-libro {
+  display: inline-block;
+  margin-bottom: 20px;
 }
 

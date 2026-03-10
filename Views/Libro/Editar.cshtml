@@ -9,7 +9,7 @@
 
     <div>
         <label>Código del libro:</label>
-        <input type="text" value="@Model.CodigoLibro" disabled />
+        <input type="text" value="@Model.CodigoLibro" disabled required/>
     </div>
 
     <div>
@@ -19,12 +19,22 @@
 
     <div>
         <label for="AnioPublicacion">Año de publicación:</label>
-        <input type="number" id="AnioPublicacion" name="AnioPublicacion" value="@Model.AnioPublicacion" />
+        <input type="number" id="AnioPublicacion" name="AnioPublicacion" value="@Model.AnioPublicacion" required/>
     </div>
 
     <div>
-        <label for="Stock">Stock:</label>
+        <label for="Stock">Cantidad:</label>
         <input type="number" id="Stock" name="Stock" value="@Model.Stock" required />
+    </div>
+
+    <div>
+        <label>Estado:</label>
+        
+        <input type="radio" id="activo" name="Estado" value="true" @(Model.Estado ? "checked" : "") />
+        <label for="activo">Activo</label>
+
+        <input type="radio" id="inactivo" name="Estado" value="false" @(!Model.Estado ? "checked" : "") />
+        <label for="inactivo">Inactivo</label>
     </div>
 
     <button type="submit" class="btn btn-success">Guardar cambios</button>

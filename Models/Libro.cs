@@ -25,5 +25,8 @@ namespace BibliotecaMVC.Models
         [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         [Column("registro_fecha")]
         public DateTime RegistroFecha { get; set; }
+
+        [Column("estado")]
+        public bool Estado { get; set; }
     }
 }

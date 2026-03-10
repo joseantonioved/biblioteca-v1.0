@@ -3,28 +3,26 @@
 <h1>Crear Libro</h1>
 
 <form asp-controller="Libro" asp-action="Crear" method="post">
-    <table>
-    <label>Codigo del libro</label>
-    <input asp-for="CodigoLibro" />
-    <br />
+    <div class="contenedor-busqueda">
+        <table>
+            <label>Codigo del libro</label>
+            <input asp-for="CodigoLibro" class="input" required/>
+            
+            <label>Titulo</label>
+            <input asp-for="Titulo" class="input" required/>
+        
+            <label>Año de Publicacion</label>
+            <input asp-for="AnioPublicacion" type="number" class="input" required/>    
 
-    <label>Titulo</label>
-    <input asp-for="Titulo" />
-    <br />
-
-    <label>Año de Publicacion</label>
-    <input asp-for="AnioPublicacion" type="number"/>
-    <br />
-
-    <label>Cantidad</label>
-    <input asp-for="Stock" type="number"/>
-    <br />
-    </table>
-
-    <button type="submit">Guardar libro</button>
-
+            <label>Cantidad</label>
+            <input asp-for="Stock" type="number" class="input" required/>
+        </table>
+        <div class="contenedor-botones">
+            <button type="submit" class="btn btn-primary opcion-guardar">Guardar libro</button>
+            <a class="btn btn-primary volver" href="@Url.Action("Index","Libro")">
+                Volver
+            </a>
+        </div>
+    </div>
 </form>
 
-<a href="@Url.Action("Index","Libro")">
-    Volver
-</a>
